@@ -1,0 +1,439 @@
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #050507;
+        color: #f0f0f0;
+        text-align: center;
+        line-height: 1.6;
+      }
+      ::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2190bd;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #e5253a;
+}
+header{
+    position: fixed;
+    width: 100%;
+    margin-top: -19%;
+}
+    header figure img{
+    width: 70px;
+    position: absolute;
+    left: 3%;
+    top: 4%;
+}
+header details summary {
+   cursor: pointer;
+}
+header details summary i {
+    font-size: 20px;
+    color: #ee5d66;
+}
+header details {
+  position: relative;
+  z-index: 1;
+}
+header details details {
+  position: relative;
+  z-index: 1;
+}
+
+header details summary {
+  display: inline-block;
+  padding: 1px;
+}
+
+summary {
+  cursor: pointer;
+  user-select: none;
+}
+summary::-webkit-details-marker {
+  display:none;
+}
+
+header nav{
+    position: absolute;
+    right: 2%;
+    width: 30px;
+    
+    
+}
+summary:focus {
+  outline: none;
+}
+header nav li {
+  position: relative;
+}
+
+header nav li::after {
+  content: attr(data-title);
+  position: absolute;
+  left: 50%;
+  top: -35px;
+  transform: translateX(-50%);
+  background: #222;
+  color: #fff;
+  padding: 3px 7px;
+  border-radius: 4px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.2s;
+  font-size: 12px;
+}
+header nav li:hover::after {
+  opacity: 1;
+  top: -30px;
+}
+
+header details ul{
+    position: absolute;
+    right: -40%;
+    width: max-content;
+    background-color: transparent;
+    list-style: none;
+    
+}
+header details ul li{
+    padding: 5px 15px;
+    color: #2190bd;
+    cursor: pointer;
+}
+header details ul li a i{
+    color: #2190bd;
+    width: 17px;
+
+}
+header details summary{
+    list-style: none;
+}
+header details summary i{
+    width: 50px;
+}
+header h1{
+    margin-left: -2%;
+    color: #6296e9;
+}
+header h1 span{
+    color: #e5253a;
+}
+ 
+      .firstsection {
+        position: relative;
+        padding: 100px 20px 200px;
+        background-color: #050507;
+        margin-top: 19%;
+      }
+
+      
+
+      .content {
+        
+        margin: 0 auto;
+        position: relative;
+        z-index: 10;
+      }
+
+      .content h1 {
+        font-size: 3.5rem;
+        font-weight: 800;
+        margin-bottom: 20px;
+        line-height: 1.1;
+      }
+
+      .content p {
+        font-size: 1.25rem;
+        color: #ccc;
+        margin-bottom: 40px;
+      }
+    
+
+    
+      .button {
+        display: inline-block;
+        padding: 18px 35px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1.1rem;
+        color: #ccc;
+        background: linear-gradient(90deg, #ff5f6d, #ffc371);
+        transition: transform 0.2s, box-shadow 0.2s;
+        border: none;
+        cursor: pointer;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(255, 95, 109, 0.4);
+      }
+
+      
+      .fc-bg-text {
+        position: absolute;
+        bottom: -150px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 15vw;
+        font-weight: 700;
+        color: #2191bd50;
+        pointer-events: none;
+        z-index: 5;
+        letter-spacing: -10px;
+        text-transform: uppercase;
+      }
+      .fc-bg-text span{
+        color: #e5253b5d;
+      }
+
+
+      .second-section {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        padding: 80px 20px;
+        background-color: #000000;
+      }
+      .third-section{
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        background-color: #000000;
+        margin-top: -7%;
+      }
+
+     
+
+      .first-card {
+        max-width: 850px;
+        height: 500px;
+        text-align: left;
+        margin-left: 0;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        padding: 25px;
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.3s;
+      }
+      .first-card:hover {
+        transform: translateY(-5px);
+      }
+      .second-card{
+        max-width: 500px;
+        max-height: 420px;
+        text-align: left;
+        margin-left: 0;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.3s;
+      }
+      .second-card:hover{
+        transform: translateY(-5px);
+      }
+      .card-regular {
+        width: 50%;
+        margin-left: -4%;
+        min-height: 50%;
+        background-color: #000;
+        border: 1px solid #333;
+      }
+      .card-bigger {
+        width: 22%;
+        min-height: 50px;
+        background-color: #000;
+        border: 1px solid #333;
+      }
+      .card-regular-1 {
+        width: 20%;
+        margin-left: -4%;
+        min-height: 20%;
+        background-color: #000;
+        border: 1px solid #333;
+      }
+      
+      .card-bigger-1 {
+        width: 22%;
+        min-height: 50px;
+        background-color: #000;
+        border: 1px solid #333;
+      }
+      
+      .card-image-wrapper {
+        background-color: #0d0d0f;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        padding: 15px;
+        text-align: center;
+        overflow: hidden;
+        min-height: 250px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .card-image-wrapper-1 {
+        background-color: #0d0d0f;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        padding: 15px;
+        text-align: center;
+        overflow: hidden;
+        min-height: 250px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+  
+
+      .card-image {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+      }
+      .card-image-2{
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+      }
+
+      .first-card h2 {
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-top: 10px;
+        margin-bottom: 5px;
+        color: #e5253a;
+      }
+      .first-card .blue{
+        color: #2190bd;
+      }
+      .first-card p {
+        color: #b0b0b0;
+        font-size: 1rem;
+      }
+      .second-card h2 {
+        font-size: 1.8rem;
+        font-weight: 700;
+        margin-top: 2px;
+        margin-bottom: 5px;
+        color: #e5253a;
+      }
+      .second-card .blue{
+        color: #2190bd;
+      }
+      .secondcard p {
+        color: #b0b0b0;
+        font-size: 1rem;
+        margin-top: 5px;
+      }
+      .scroll-container {
+        margin-top: -5%;
+        overflow-x: hidden;
+        overflow-y: hidden;
+        white-space: nowrap;
+        padding-bottom: 60px;
+      }
+
+      
+      .gallery-wrapper {
+        display: inline-flex;
+        gap: 80px;
+        padding: 120px 100px;
+        transform-style: preserve-3d;
+      }
+
+     
+      .card {
+        width: 220px;
+        height: 320px;
+        position: relative;
+        cursor: pointer;
+        transition: transform 0.4s ease, filter 0.4s ease;
+        transform: perspective(1000px) rotateY(-25deg);
+      }
+
+      .card:hover {
+        transform: perspective(1200px) rotateY(-5deg) scale(1.1);
+        filter: brightness(1.1);
+      }
+
+      .card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 14px;
+        box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.25);
+      }
+
+      .card-text {
+        position: absolute;
+        bottom: -35px;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        opacity: 0;
+        font-size: 1.05rem;
+        font-weight: 600;
+        transition: 0.4s ease;
+        color: #2190bd;
+      }
+      .card-text span{
+        color: #e5253a;
+      }
+
+      .card:hover .card-text {
+        opacity: 1;
+        bottom: -25px;
+      }
+      footer{
+        position: absolute;
+        width: 100%;
+      
+      }
+      footer p{
+        font-size: 15px;
+        margin-left: 5%;
+        margin-top: 1%;
+        color: #ccc;
+      }
+      footer p span{
+        color: #2190bd;
+        transition: 0.4s ease;
+      }
+      footer p span:hover{
+        color: #e5253a;
+        font-size: 20px;
+      }
+      footer a{
+        display: inline-block;
+        padding: 10px 30px;
+        border-radius: 12px;
+        font-weight: bold;
+        font-size: 1.1rem;
+        color: #fff;
+        background: #2190bd;
+        text-decoration: none;
+        margin-left: 2%;
+      }
+      footer .then{
+        margin-left: 50%;
+        background: #e5253a;
+        color: #fff;
+      }
+      
+      
+     
+
+      
